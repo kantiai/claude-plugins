@@ -1,0 +1,14 @@
+{
+  "name": "kantiai",
+  "description": "Plugins from Kanti AI: a voice for Claude Code that works offline",
+  "owner": {"name": "Kanti AI", "email": "desk@kantiai.com"},
+  "plugins": [
+    {
+      "name": "kanti-voice",
+      "source": "./plugins/kanti-voice",
+      "description": "Claude says things out loud on your computer: when the tests are done, when it needs you, or a summary while you make coffee. A small offline English voice, no API key.",
+      "category": "productivity",
+      "keywords": ["tts", "text-to-speech", "voice", "speech", "offline", "accessibility", "notification"]
+    }
+  ]
+}

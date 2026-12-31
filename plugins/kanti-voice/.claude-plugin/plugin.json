@@ -1,0 +1,10 @@
+{
+  "name": "kanti-voice",
+  "version": "1.0.1",
+  "description": "Claude says things out loud on your computer with a small offline English voice. No API key.",
+  "author": {"name": "Kanti AI", "email": "desk@kantiai.com", "url": "https://kantiai.com/?utm_source=claude-code&utm_medium=listing"},
+  "homepage": "https://kantiai.com/?utm_source=claude-code&utm_medium=listing",
+  "repository": "https://github.com/kantiai/claude-plugins",
+  "license": "Apache-2.0",
+  "keywords": ["tts", "text-to-speech", "voice", "speech", "offline", "accessibility", "notification"]
+}

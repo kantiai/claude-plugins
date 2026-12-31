@@ -1,0 +1,17 @@
+name: Test
+on: [push, workflow_dispatch]
+permissions: {contents: read}
+jobs:
+  plugin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: '24'}
+      - run: npm install -g @anthropic-ai/claude-code
+      - run: claude plugin validate . && claude plugin validate plugins/kanti-voice
+      - name: Install as a person would
+        run: |
+          claude plugin marketplace add kantiai/claude-plugins
+          claude plugin install kanti-voice@kantiai
+          claude plugin list | tee list.txt && grep -q kanti-voice list.txt

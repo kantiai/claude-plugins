@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "kanti-tts": {"command": "npx", "args": ["-y", "kanti-tts-mcp@1"]}
+  }
+}
