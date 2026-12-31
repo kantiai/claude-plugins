@@ -20,6 +20,6 @@ Then ask:
 - "Save this paragraph as intro.wav."
 - Or type `/kanti-voice:voice Your coffee is ready.`
 
-It needs Node 18 or later on macOS, Windows or Linux (with `aplay` or `paplay`). It speaks only when you ask.
+It needs Node 18 or later on macOS, Windows or Linux (with `aplay`). It speaks only when you ask.
 
 The plugin has one skill and one [MCP server](https://github.com/kantiai/kanti-tts-mcp). Both are Apache-2.0.
